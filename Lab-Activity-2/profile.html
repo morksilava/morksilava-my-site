@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A personal profile page with information about me and a contact form.">
+    <title>About Me</title>
+  </head>
+  <body>
+
+    <header>
+      <h1>Mark Edcel N. Silava</h1>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="about">
+        <h2>About me</h2>
+        <p>
+          Hello! I am a student taking up Web Systems and Technologies. I am
+          learning how to build websites that are well structured and usable by
+          everyone, including people who rely on a keyboard or a screen reader.
+          This page is my first project using semantic HTML5.
+        </p>
+        <img src="photo.jpg" alt="Portrait of Your Name smiling at the camera" width="200" height="200">
+      </section>
+
+      <section id="interests">
+        <h2>What I like</h2>
+        <ul>
+          <li>Building websites</li>
+          <li>Playing guitar</li>
+          <li>Learning new programming skills</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact me</h2>
+        <form>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <fieldset>
+            <legend>Preferred contact</legend>
+            <label><input type="radio" name="c" value="email"> Email</label>
+            <label><input type="radio" name="c" value="phone"> Phone</label>
+          </fieldset>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Your Name</p>
+    </footer>
+
+  </body>
+</html>
